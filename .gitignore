@@ -1,3 +1,2 @@
-# 生成器中间产物,可由 tools/collect-css.js + tools/build-dark.js 重新生成
-tools/css-dump/
-tools/dark-generated.css
+.DS_Store
+Thumbs.db

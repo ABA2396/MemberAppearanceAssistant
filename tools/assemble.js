@@ -1,6 +1,6 @@
 // 组装:模板 + theme-dark.css 编译的变量表 → 仓库的 member-dark.user.js
 // 动态引擎接管站方样式映射后,构建只剩这一步静态注入(变量表是固定色板,不随站方改版变)
-// 用法: node assemble.js
+// 用法: node tools/assemble.js
 import fs from 'node:fs';
 const dir = import.meta.dirname;
 const themeCss = fs.readFileSync(dir + '/theme-dark.css', 'utf8').replace(/\/\*[\s\S]*?\*\//g, '');

@@ -1,5 +1,7 @@
 # member.bilibili.com 暗色模式 M0 探查笔记
 
+> 历史调研记录：本文记录项目初期（M0 阶段）对创作中心页面结构与样式体系的探查数据。文末“逐组件类名覆盖”的早期路线已被当前的运行时 CSSOM 动态映射引擎取代，本文保留供查阅历史页面载体与 DOM 结构参考。
+
 数据:`raw-p1..11.json`(probe 全量)、`probe2-*.json`(布局树)、`probe3/4-*.json`(样式统计)、`css-dump/`(26 张壳 CSS 1.1MB + 4 张 b-style 主题 CSS)。实验:每会话注入 `<style id=member-dark-probe>` 改变量后读 computed,用完即删,全部成功移除。
 
 ## 一、全局判别与机制
